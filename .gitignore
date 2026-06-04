@@ -1,0 +1,14 @@
+# Workspace metadata
+.metadata/
+autoanalyze/
+JavaProject/
+
+# IDE files
+.idea/
+out/
+*.iml
+
+# Java build outputs
+*.class
+bin/
+**/bin/
